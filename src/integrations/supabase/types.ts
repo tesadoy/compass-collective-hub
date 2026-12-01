@@ -26,6 +26,7 @@ export type Database = {
           phone: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
@@ -61,6 +62,7 @@ export type Database = {
           title: string
           uploaded_by: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           created_at?: string
@@ -104,6 +106,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           department: string
@@ -140,6 +143,7 @@ export type Database = {
           sent_by: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           audience?: string
           body: string
@@ -174,6 +178,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           created_at?: string
@@ -214,6 +219,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           division: string
@@ -245,6 +251,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
